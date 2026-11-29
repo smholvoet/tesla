@@ -24,7 +24,7 @@
 
 ## Manufacturing details
 - **VIN**: `XP7YGCER6VB######`
-- **Manufacturing plant:** Gigafactory Berlin-BrandenBurg
+- **Manufacturing plant:** [Gigafactory Berlin-Brandenburg](https://www.tesla.com/giga-berlin)
 
 ## Software @ delivery
 TBD
