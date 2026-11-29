@@ -4,11 +4,9 @@
 | Milestone | Date |
 |---|---|
 | Ordered | 24/09/2026 |
-| VIN assigned | TBD |
-| Built | TBD |
-| In transit | TBD |
-| Pickup | TBD |
-| Delivered | TBD |
+| VIN assigned | 02/11/2026 |
+| Built | 18/11/2026 |
+| Delivered | 11/12/2026 |
 
 ## Specifications
 | Option code | Specification |
@@ -23,6 +21,22 @@
 | `CPF0` | Standard Connectivity |
 | `SC04` | Pay-Per-Use Supercharging |
 | `TW01` | Tow Package |
+
+## Manufacturing details
+- **VIN**: XP7YGCER6VB######
+- **Manufacturing plant:** Gigafactory Berlin-BrandenBurg
+
+## Software @ delivery
+TBD
+
+## Configurator images
+| 3/4 View | Side | Rear |
+| :---: | :---: | :---: |
+| ![Front three-quarter](assets/STUD_3QTR.png) | ![Side](assets/STUD_SIDE.png) | ![Rear](assets/STUD_REAR.png) |
+
+| Wheels | Interior |
+| :---: | :---: |
+ ![Wheels](assets/RIMCLOSEUP.png) | ![Interior](assets/STUD_SEAT.jpeg) |
 
 ## References
 - [Model Y Owner's Manual](https://www.tesla.com/ownersmanual/modely/en_us/index.html)
