@@ -23,7 +23,7 @@
 | `TW01` | Tow Package |
 
 ## Manufacturing details
-- **VIN**: XP7YGCER6VB######
+- **VIN**: `XP7YGCER6VB######`
 - **Manufacturing plant:** Gigafactory Berlin-BrandenBurg
 
 ## Software @ delivery
